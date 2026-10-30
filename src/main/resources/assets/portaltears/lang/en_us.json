@@ -1,13 +1,15 @@
 {
-  "itemGroup.portaltears": "Example Mod Tab",
-  "block.portaltears.example_block": "Example Block",
-  "item.portaltears.example_item": "Example Item",
-
   "portaltears.configuration.title": "PortalTears Configs",
   "portaltears.configuration.section.portaltears.common.toml": "PortalTears Configs",
   "portaltears.configuration.section.portaltears.common.toml.title": "PortalTears Configs",
   "portaltears.configuration.items": "Item List",
   "portaltears.configuration.logDirtBlock": "Log Dirt Block",
   "portaltears.configuration.magicNumberIntroduction": "Magic Number Text",
-  "portaltears.configuration.magicNumber": "Magic Number"
+  "portaltears.configuration.magicNumber": "Magic Number",
+  "portaltears.travel.no_safe_spot": "The tears found no safe place to send you",
+  "effect.portaltears.tears": "Tears",
+  "item.minecraft.potion.effect.tears": "Tears Potion",
+  "item.minecraft.splash_potion.effect.tears": "Splash Tears Potion",
+  "item.minecraft.lingering_potion.effect.tears": "Lingering Tears Potion",
+  "item.minecraft.tipped_arrow.effect.tears": "Arrow of Tears"
 }
