@@ -7,6 +7,7 @@ import java.util.Set;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
@@ -79,11 +80,22 @@ public final class NetherTravel {
             }
             return false;
         }
+        spawnPortalParticles(entity);
         Entity arrived = entity.teleport(trip.get());
         if (arrived != null) {
             arrived.resetFallDistance();
+            spawnPortalParticles(arrived);
         }
         return true;
+    }
+
+    // A burst of nether portal particles around the entity, visible to every nearby player
+    public static void spawnPortalParticles(Entity entity) {
+        if (entity.level() instanceof ServerLevel level) {
+            double halfWidth = entity.getBbWidth() / 2;
+            level.sendParticles(ParticleTypes.PORTAL, entity.getX(), entity.getY(0.5), entity.getZ(),
+                    64, halfWidth, entity.getBbHeight() / 2, halfWidth, 0.5);
+        }
     }
 
     // Potion effects are applied while Minecraft is looping over entities or their effects, and changing dimension

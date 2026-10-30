@@ -44,9 +44,11 @@ public class CryingPearlHandler {
         event.setCanceled(true);
         pearl.discard();
 
+        NetherTravel.spawnPortalParticles(player);
         ServerPlayer arrived = player.teleport(trip.get());
         if (arrived != null) {
             arrived.resetFallDistance();
+            NetherTravel.spawnPortalParticles(arrived);
         }
     }
 }
