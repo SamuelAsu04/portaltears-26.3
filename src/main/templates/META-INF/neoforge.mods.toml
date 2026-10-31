@@ -39,7 +39,7 @@ iconBlur=true
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="SamuelAsu04"
+authors="sasux"
 
 # The description text for the mod (multi line!) (#mandatory)
 # Shown when the player's language has no "neoforge.screen.mods.info.description.portaltears" translation
