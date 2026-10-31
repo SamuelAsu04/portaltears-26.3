@@ -39,11 +39,12 @@ iconBlur=true
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-#authors=""
+authors="SamuelAsu04"
 
 # The description text for the mod (multi line!) (#mandatory)
+# Shown when the player's language has no "neoforge.screen.mods.info.description.portaltears" translation
 description='''
-Example mod description.
+Crying obsidian becomes the key to the Nether. Throw an ender pearl at it to travel without a portal, turn obsidian into crying obsidian with charged creepers, collect its tears in a cauldron to get the Tears Potion, and launch sulfur cubes that send mobs to the other side.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

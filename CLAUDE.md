@@ -6,6 +6,8 @@
 
 No mezcles palabras en inglés en el texto: usa los nombres de Minecraft en español (poción arrojadiza, poción persistente, soporte para pociones, obsidiana llorosa…) y términos en español en lugar de anglicismos (imágenes en vez de sprites, consejo en vez de tip, interfaz en vez de HUD). Solo el código, los nombres de archivo y las herramientas o programas van tal cual.
 
+Usa los nombres oficiales del juego en español de España (`es_es`): **caliza puntiaguda** (no «espeleotema»), **frasco de cristal** (no «botella»), **cubo de azufre**, «Poción de X **arrojadiza**/**persistente**». Las otras variantes del español usan nombres distintos; los archivos `lang/es_*.json` tienen cada uno los suyos.
+
 Los identificadores del código, las claves de traducción (`portaltears.crying_pearl.no_safe_spot`) y los mensajes de commit pueden ir en inglés, por convención.
 
 ## Proyecto

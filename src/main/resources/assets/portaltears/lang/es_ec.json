@@ -1,4 +1,5 @@
 {
+  "neoforge.screen.mods.info.description.portaltears": "La obsidiana llorosa se convierte en la llave del Nether. Lanza una perla de ender contra ella para viajar sin portal, convierte obsidiana en obsidiana llorosa con creepers cargados, recoge sus lágrimas en un caldero para conseguir la Poción de Lágrimas y lanza cubos de azufre que mandan a las criaturas al otro lado.",
   "portaltears.travel.no_safe_spot": "Las lágrimas no encontraron un lugar seguro al que enviarte",
   "effect.portaltears.tears": "Lágrimas",
   "item.minecraft.potion.effect.tears": "Poción de Lágrimas",

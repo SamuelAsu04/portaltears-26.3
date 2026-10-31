@@ -1,11 +1,5 @@
 {
-  "portaltears.configuration.title": "PortalTears Configs",
-  "portaltears.configuration.section.portaltears.common.toml": "PortalTears Configs",
-  "portaltears.configuration.section.portaltears.common.toml.title": "PortalTears Configs",
-  "portaltears.configuration.items": "Item List",
-  "portaltears.configuration.logDirtBlock": "Log Dirt Block",
-  "portaltears.configuration.magicNumberIntroduction": "Magic Number Text",
-  "portaltears.configuration.magicNumber": "Magic Number",
+  "neoforge.screen.mods.info.description.portaltears": "Crying obsidian becomes the key to the Nether. Throw an ender pearl at it to travel without a portal, turn obsidian into crying obsidian with charged creepers, collect its tears in a cauldron to get the Tears Potion, and launch sulfur cubes that send mobs to the other side.",
   "portaltears.travel.no_safe_spot": "The tears found no safe place to send you",
   "effect.portaltears.tears": "Tears",
   "item.minecraft.potion.effect.tears": "Tears Potion",
