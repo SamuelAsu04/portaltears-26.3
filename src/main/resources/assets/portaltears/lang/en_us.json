@@ -11,5 +11,22 @@
   "item.minecraft.potion.effect.tears": "Tears Potion",
   "item.minecraft.splash_potion.effect.tears": "Splash Tears Potion",
   "item.minecraft.lingering_potion.effect.tears": "Lingering Tears Potion",
-  "item.minecraft.tipped_arrow.effect.tears": "Arrow of Tears"
+  "item.minecraft.tipped_arrow.effect.tears": "Arrow of Tears",
+  "block.portaltears.tears_cauldron": "Tears Cauldron",
+  "advancements.portaltears.crying_pearl.title": "Between Tears",
+  "advancements.portaltears.crying_pearl.description": "Travel to the Nether by throwing an ender pearl at crying obsidian",
+  "advancements.portaltears.crying_all_night.title": "Crying All Night",
+  "advancements.portaltears.crying_all_night.description": "Let crying obsidian drip until a cauldron fills up with tears",
+  "advancements.portaltears.sweet_tears.title": "Sweet Tears",
+  "advancements.portaltears.sweet_tears.description": "Drink a Tears Potion",
+  "advancements.portaltears.electric_tears.title": "Electric Tears",
+  "advancements.portaltears.electric_tears.description": "Have a charged creeper turn obsidian into crying obsidian next to a nether portal",
+  "advancements.portaltears.portal_cube.title": "Portal Cube",
+  "advancements.portaltears.portal_cube.description": "Launch a sulfur cube carrying crying obsidian into a mob to send it to the other side",
+  "jei.portaltears.tears_potion.obtain": "Put crying obsidian on top of a block, hang a pointed dripstone under that block and place an empty cauldron below its tip. About every 2 Minecraft days the crying obsidian drips, dries up into obsidian and fills the cauldron with tears. Use a glass bottle on it, or a dispenser with glass bottles facing it, to get a Tears Potion.",
+  "jei.portaltears.tears_potion.effect": "Sends whoever drinks it or is hit by it to the Nether, or back to the Overworld, near the equivalent coordinates. It has no effect in the End, nor on endermen and endermites.",
+  "jei.portaltears.crying_obsidian.pearl": "Throw an ender pearl at it to travel to the Nether, or back to the Overworld, without a portal.",
+  "jei.portaltears.crying_obsidian.creeper": "When a charged creeper explodes next to an active nether portal, each nearby obsidian block has a 50% chance to become crying obsidian.",
+  "jei.portaltears.crying_obsidian.drip": "On top of the block a pointed dripstone hangs from, it drips tears into an empty cauldron below (see Tears Potion).",
+  "jei.portaltears.crying_obsidian.cube": "Inside a sulfur cube, it sends the mobs the cube slams into at high speed to the other side. Players are never sent."
 }

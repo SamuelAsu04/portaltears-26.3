@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:nether/obtain_crying_obsidian",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "translate": "advancements.portaltears.crying_pearl.title"
+    },
+    "description": {
+      "translate": "advancements.portaltears.crying_pearl.description"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "portaltears:crying_all_night",
+  "criteria": {
+    "drink_tears": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:potion",
+          "predicates": {
+            "minecraft:potion_contents": {
+              "potions": "portaltears:tears"
+            }
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": "portaltears:tears"
+      }
+    },
+    "title": {
+      "translate": "advancements.portaltears.sweet_tears.title"
+    },
+    "description": {
+      "translate": "advancements.portaltears.sweet_tears.description"
+    }
+  }
+}

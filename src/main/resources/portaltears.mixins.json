@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.sasux.portaltears.mixin",
+  "mixins": [
+    "PointedDripstoneBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

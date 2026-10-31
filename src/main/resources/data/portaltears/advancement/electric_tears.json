@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:nether/obtain_crying_obsidian",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:creeper_head"
+    },
+    "title": {
+      "translate": "advancements.portaltears.electric_tears.title"
+    },
+    "description": {
+      "translate": "advancements.portaltears.electric_tears.description"
+    }
+  }
+}

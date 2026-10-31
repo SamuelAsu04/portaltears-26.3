@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:nether/obtain_crying_obsidian",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:sulfur_cube_bucket"
+    },
+    "title": {
+      "translate": "advancements.portaltears.portal_cube.title"
+    },
+    "description": {
+      "translate": "advancements.portaltears.portal_cube.description"
+    }
+  }
+}

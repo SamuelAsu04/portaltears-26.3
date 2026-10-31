@@ -1,9 +1,9 @@
 package org.sasux.portaltears;
 
-import java.util.LinkedHashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
-import java.util.Set;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -36,8 +36,8 @@ public final class NetherTravel {
     // How many blocks around the target column we search for a safe place to land
     private static final int SEARCH_RADIUS = 16;
 
-    // Entities waiting to travel at the end of the current server tick
-    private static final Set<Entity> PENDING = new LinkedHashSet<>();
+    // Entities waiting to travel at the end of the current server tick, with what to run if they arrive
+    private static final Map<Entity, Runnable> PENDING = new LinkedHashMap<>();
 
     private NetherTravel() {
     }
@@ -78,6 +78,9 @@ public final class NetherTravel {
             if (entity instanceof ServerPlayer player && destinationOf(player.level()) != null) {
                 player.sendOverlayMessage(Component.translatable(NO_SAFE_SPOT));
             }
+            // Same cooldown as after using a portal, so things that send entities on contact
+            // (like the crying obsidian sulfur cube) don't retry the search every tick
+            entity.setPortalCooldown();
             return false;
         }
         spawnPortalParticles(entity);
@@ -101,7 +104,13 @@ public final class NetherTravel {
     // Potion effects are applied while Minecraft is looping over entities or their effects, and changing dimension
     // there removes the entity mid-loop. So effects only schedule the trip, and it happens at the end of the tick.
     public static void schedule(Entity entity) {
-        PENDING.add(entity);
+        schedule(entity, () -> {});
+    }
+
+    // Same, running onArrival only if the entity really reaches the other dimension.
+    // Scheduling the same entity again in the same tick is ignored.
+    public static void schedule(Entity entity, Runnable onArrival) {
+        PENDING.putIfAbsent(entity, onArrival);
     }
 
     @SubscribeEvent
@@ -109,11 +118,11 @@ public final class NetherTravel {
         if (PENDING.isEmpty()) {
             return;
         }
-        List<Entity> batch = List.copyOf(PENDING);
+        List<Map.Entry<Entity, Runnable>> batch = List.copyOf(PENDING.entrySet());
         PENDING.clear();
-        for (Entity entity : batch) {
-            if (entity.isAlive()) {
-                travel(entity);
+        for (Map.Entry<Entity, Runnable> pending : batch) {
+            if (pending.getKey().isAlive() && travel(pending.getKey())) {
+                pending.getValue().run();
             }
         }
     }

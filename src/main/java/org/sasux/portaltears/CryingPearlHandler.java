@@ -6,6 +6,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownEnderpearl;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.portal.TeleportTransition;
 import net.minecraft.world.phys.BlockHitResult;
@@ -49,6 +50,9 @@ public class CryingPearlHandler {
         if (arrived != null) {
             arrived.resetFallDistance();
             NetherTravel.spawnPortalParticles(arrived);
+            if (arrived.level().dimension() == Level.NETHER) {
+                ModAdvancements.award(arrived, ModAdvancements.CRYING_PEARL);
+            }
         }
     }
 }

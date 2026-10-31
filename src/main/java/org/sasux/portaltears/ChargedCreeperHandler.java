@@ -54,10 +54,15 @@ public class ChargedCreeperHandler {
             return;
         }
 
+        boolean converted = false;
         for (BlockPos pos : obsidian) {
             if (level.getRandom().nextFloat() < CONVERSION_CHANCE) {
                 level.setBlockAndUpdate(pos, Blocks.CRYING_OBSIDIAN.defaultBlockState());
+                converted = true;
             }
+        }
+        if (converted) {
+            ModAdvancements.awardNearby(level, BlockPos.containing(center), ModAdvancements.ELECTRIC_TEARS);
         }
     }
 }
