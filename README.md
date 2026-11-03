@@ -9,6 +9,7 @@
 | **Java** | 25 |
 | **Lado** | Cliente y servidor (necesario en ambos) |
 | **Compatibilidad** | JEI (opcional): páginas de información de la poción y de la obsidiana llorosa |
+| **Descarga** | [Modrinth](https://modrinth.com/mod/portal-tears) |
 
 ---
 
@@ -93,7 +94,7 @@ Inglés y las siete variantes de español del juego (España, México, Argentina
 ## Instalación
 
 1. Instala [NeoForge](https://neoforged.net/) para Minecraft 26.3.
-2. Copia el `.jar` de PortalTears en la carpeta `mods`.
+2. Descarga PortalTears desde [Modrinth](https://modrinth.com/mod/portal-tears) y copia el `.jar` en la carpeta `mods`.
 3. En un servidor, instálalo también en el servidor.
 
 ---
